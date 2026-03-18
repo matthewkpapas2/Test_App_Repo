@@ -163,11 +163,11 @@ class Weatherlink(RMParser):
             self.addValue(RMParser.dataType.CONDITION, timestamp, RMParser.conditionType.LightRain)
             log.debug("Current Condition Light Rain")
 
-        elif (0.098 < RAINRATE <= 0.39):
+        elif (0.098 < RAINRATE <= 0.59):
             self.addValue(RMParser.dataType.CONDITION, timestamp, RMParser.conditionType.RainShowers)
             log.debug("Current Condition Rain Showers")
 
-        elif (RAINRATE > 0.39):
+        elif (RAINRATE > 0.59):
             self.addValue(RMParser.dataType.CONDITION, timestamp, RMParser.conditionType.HeavyRain)
             log.debug("Current Condition Heavy Rain")
 

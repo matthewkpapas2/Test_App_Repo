@@ -18,7 +18,7 @@ class Weatherlink(RMParser):
     parserEnabled = True
     parserDebug = False
     params = {
-        "StationId": "218119",
+        "StationId": "",
         "APIKey": "",
         "APISecret": ""
     }
